@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://somervillerestoration.com/sitemap.xml
